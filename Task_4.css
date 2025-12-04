@@ -1,0 +1,57 @@
+#content{
+    background: antiquewhite;
+    padding: 150px;
+    border-radius: 10px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+    width: 240px;
+    padding-right: 200px;
+    border: 5cm black;
+    
+}
+#numberInput{
+    width: 100%;
+    text-align: center;
+    background: transparent;
+    padding: 8px 16px;
+}
+p{
+    width: 100%;
+}
+header{
+    text-align: center;
+    font-weight: 1100;
+    font-weight: bolder;
+    font-size: larger;
+    padding-left: 40px;
+    padding-bottom: 60px;
+}
+button{  
+    width: 115%;
+    border-radius: 2px;
+    padding: 8px 16px;
+    border: none;
+    background-color: burlywood;
+    cursor: pointer;
+
+}
+button:hover{
+    background-color: rgb(163, 112, 44);
+}
+#main{
+    grid-template-columns: 10cm;
+    padding-left: 50px;
+    padding-bottom: 10px;
+}
+body{
+    padding-left: 550px;
+    padding-top: 80px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    background-color: burlywood;
+}
+footer{
+    padding-top: 160px;
+    padding-left: 150px;
+}
+#input{
+    padding-bottom: 30px;
+}
